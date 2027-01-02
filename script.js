@@ -22,3 +22,11 @@ let valueInString = String(score);
 console.log(valueInString);
 console.log(typeof valueInString);
 
+let isLoggedIn = 0
+let booleanIsLoggedIn = Boolean(isLoggedIn);
+console.log(isLoggedIn);
+console.log(booleanIsLoggedIn);
+let str1 = "sufiya"
+let str2 = "loves"
+let str3 = "coding"
+console.log(str1 + " " + str2 + " " +  str3);
